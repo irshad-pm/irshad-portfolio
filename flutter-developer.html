@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Irshad PM - Junior Flutter Developer. Mobile app projects, REST API and Firebase integration.">
+<title>Irshad PM | Flutter Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0b1f3a; --navy-2: #13305a; --gold: #c9a227; --gold-soft: #f4ead0;
+    --bg: #f7f8fb; --surface: #ffffff; --text: #1a2233; --muted: #5d6779;
+    --border: #e4e8f0; --radius: 16px; --shadow: 0 10px 30px rgba(11,31,58,0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: var(--navy-2); text-decoration: none; }
+  a:hover { color: var(--gold); }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { line-height: 1.2; color: var(--navy); }
+  .eyebrow { display: inline-block; font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 10px; }
+
+  header.site { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  header.site .container { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: 16px; flex-wrap: wrap; }
+  .brand { font-family: "Playfair Display", Georgia, serif; font-weight: 700; font-size: 1.25rem; color: var(--navy); }
+  .brand span { color: var(--gold); }
+  .back { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; color: var(--text); font-weight: 500; font-size: 0.95rem; }
+  .back:hover { background: var(--gold-soft); color: var(--navy); }
+
+  .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 72px 0 64px; }
+  .hero .eyebrow { color: #e7c75a; }
+  .hero h1 { color: #fff; font-family: "Playfair Display", Georgia, serif; font-size: clamp(2.2rem, 5vw, 3.2rem); }
+  .hero .sub { color: #e3e9f5; margin-top: 12px; max-width: 680px; font-size: 1.05rem; }
+  .hero .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .hero .meta span { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22); padding: 7px 14px; border-radius: 999px; font-size: 0.9rem; }
+  .hero .meta a { color: #fff; }
+
+  section { padding: 64px 0; }
+  section.alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  h2 { font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 24px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px 28px; box-shadow: var(--shadow); }
+  .card h3 { font-size: 1.15rem; }
+  .card .org { color: var(--navy-2); font-weight: 600; margin-top: 2px; }
+  .card .period { color: var(--muted); font-size: 0.92rem; margin-bottom: 12px; }
+  .card ul { margin-left: 20px; color: var(--muted); }
+  .card li { margin-bottom: 6px; }
+  .stack { display: grid; gap: 18px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .project h3 { font-size: 1.05rem; }
+  .project .tech { color: var(--gold); font-size: 0.85rem; font-weight: 600; margin: 4px 0 10px; }
+  .project p { color: var(--muted); font-size: 0.95rem; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+  .tags li { background: var(--gold-soft); color: var(--navy); padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 500; }
+  .skill-group h3 { font-size: 0.95rem; margin-bottom: 10px; }
+
+  footer { padding: 28px 0; color: var(--muted); font-size: 0.92rem; text-align: center; border-top: 1px solid var(--border); }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media (max-width: 600px) { .card { padding: 20px; } .hero { padding: 52px 0 44px; } }
+  @media print { header.site { display: none; } .hero { background: #fff; color: var(--text); } .hero h1, .hero .sub { color: var(--navy); } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="container">
+    <a class="brand" href="index.html">Irshad <span>PM</span></a>
+    <a class="back" href="index.html">&larr; Back to portfolio</a>
+  </div>
+</header>
+
+<header class="hero">
+  <div class="container">
+    <span class="eyebrow">Flutter Developer</span>
+    <h1>Irshad PM</h1>
+    <p class="sub">Junior Flutter Developer with one year of experience building Android and iOS apps using Flutter, Dart, REST APIs and Firebase.</p>
+    <div class="meta">
+      <span>Abu Dhabi, UAE</span>
+      <span>Immediate joiner</span>
+      <span>Visit visa valid until 07 Jan 2027</span>
+      <a href="mailto:irshadpmirshad333@gmail.com"><span>irshadpmirshad333@gmail.com</span></a>
+      <a href="https://wa.me/971503982508"><span>WhatsApp +971 50 398 2508</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="summary">
+    <div class="container">
+      <span class="eyebrow">Profile</span>
+      <h2>Professional summary</h2>
+      <div class="card">
+        <p style="color: var(--muted);">Junior Flutter Developer with 1 year of experience building mobile apps using Flutter, Dart, REST APIs and Firebase, and 4 years of cashier experience in POS billing, cash handling and customer service. Seeking Flutter, Cashier, Retail Assistant or Inventory Control roles in Abu Dhabi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="alt">
+    <div class="container">
+      <span class="eyebrow">Experience</span>
+      <h2>Work experience</h2>
+      <article class="card">
+        <h3>Flutter Developer</h3>
+        <div class="org">Level X, India</div>
+        <div class="period">Nov 2024 – Nov 2025</div>
+        <ul>
+          <li>Built Android and iOS apps using Flutter and Dart.</li>
+          <li>Designed screens that work across different phone sizes.</li>
+          <li>Connected apps to REST APIs and Firebase (Authentication, Firestore).</li>
+          <li>Used Provider and Bloc to manage app state.</li>
+          <li>Fixed bugs and improved app performance.</li>
+          <li>Used Git and GitHub for version control.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <span class="eyebrow">Projects</span>
+      <h2>Selected projects</h2>
+      <div class="grid-2">
+        <article class="card project">
+          <h3>Lumina Player</h3>
+          <div class="tech">Flutter · Dart</div>
+          <p>Cross-platform video player app with playback controls and a clean interface.</p>
+        </article>
+        <article class="card project">
+          <h3>Service Store</h3>
+          <div class="tech">Flutter · Dart · Firebase</div>
+          <p>App to find nearby shops and service providers, with responsive screens.</p>
+        </article>
+        <article class="card project">
+          <h3>Flappy Bird</h3>
+          <div class="tech">Flutter · Dart</div>
+          <p>2D game with collision detection, score tracking and smooth controls.</p>
+        </article>
+        <article class="card project">
+          <h3>RoadZilla</h3>
+          <div class="tech">Flutter · Dart</div>
+          <p>2D racing game using StatefulWidget for dynamic UI updates.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="alt">
+    <div class="container">
+      <span class="eyebrow">Skills</span>
+      <h2>Technical skills</h2>
+      <div class="grid-2">
+        <div class="card skill-group">
+          <h3>Flutter &amp; Dart</h3>
+          <ul class="tags"><li>Flutter</li><li>Dart</li><li>OOP</li><li>Responsive UI</li><li>Cross-platform apps</li></ul>
+        </div>
+        <div class="card skill-group">
+          <h3>State management</h3>
+          <ul class="tags"><li>Provider</li><li>Bloc</li></ul>
+        </div>
+        <div class="card skill-group">
+          <h3>Backend</h3>
+          <ul class="tags"><li>REST APIs</li><li>JSON</li><li>Firebase Authentication</li><li>Firestore</li></ul>
+        </div>
+        <div class="card skill-group">
+          <h3>Tools</h3>
+          <ul class="tags"><li>Git</li><li>GitHub</li><li>Android Studio</li><li>VS Code</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <span class="eyebrow">Education</span>
+      <h2>Education</h2>
+      <div class="stack">
+        <article class="card">
+          <h3>Diploma in Software Development</h3>
+          <div class="org">Level X, Kozhikode (Hi Lite)</div>
+          <div class="period">2023 – 2024</div>
+        </article>
+        <article class="card">
+          <h3>Higher Secondary (12th Pass), Humanities</h3>
+          <div class="org">GHSS Irikkur, Kannur, Kerala</div>
+          <div class="period">2017 – 2018</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="languages" class="alt">
+    <div class="container">
+      <span class="eyebrow">Languages</span>
+      <h2>Languages</h2>
+      <ul class="tags"><li>English</li><li>Hindi</li><li>Malayalam</li><li>Tamil</li><li>Kannada</li></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Irshad PM · Abu Dhabi, UAE · <a href="index.html">Back to portfolio</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
